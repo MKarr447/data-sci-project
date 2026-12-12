@@ -16,6 +16,10 @@ The work lives in one notebook, `project.ipynb`. Raw NOAA files, Census ACS tabl
 
 ---
 
+
+##Download Data From https://www.ncei.noaa.gov/access/storm-events-database/
+
+
 ## Start here: the basics
 
 **In this README:** [basics](#start-here-the-basics) · [map readout](#what-the-predictor-output-means) · [fatalities](#what-the-fatality-predictor-output-means) · [high damage](#what-the-high-damage-classifier-output-means) · [research question](#research-question) · [how to run](#how-to-run-it) · [pipeline](#pipeline-section-by-section) · [quick answers](#quick-answers) · [demo](#talking-through-a-live-demo) · [counts](#counts-at-a-glance)
