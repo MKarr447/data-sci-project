@@ -1,0 +1,18 @@
+# NOAA Storm Events project (project.ipynb, train_high_damage.py)
+# Use Python 3.14. Pins match .venv so the saved sklearn joblibs load.
+#
+#   python -m venv .venv
+#   .venv\Scripts\python -m pip install -r requirements.txt
+#   Then pick .venv as the notebook kernel.
+
+pandas==3.1.1
+numpy==2.5.4
+matplotlib==3.11.2
+scikit-learn==1.9.1
+joblib==1.6.0
+scipy==1.18.1
+ipywidgets==8.1.9
+ipyleaflet==0.20.0
+ipympl==0.10.0
+ipykernel==7.4.0
+folium==0.20.0
